@@ -18,10 +18,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-06-18T07:12:43Z",
-                "open_issues": 13,
+                "open_issues": 18,
                 "owner": "HHHHHejia",
                 "repo": "Awesome-AgenticLLM-RL-Papers",
-                "stars": 1932,
+                "stars": 1937,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -39,10 +39,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2025-09-18T18:48:52Z",
-                "open_issues": 10,
+                "open_issues": 11,
                 "owner": "WuizaKaseiyo",
                 "repo": "awesome-deep-research-agent",
-                "stars": 639,
+                "stars": 640,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -60,10 +60,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-10-14T08:01:36Z",
-                "open_issues": 6,
+                "open_issues": 9,
                 "owner": "YunjiaXi",
                 "repo": "Awesome-Search-Agent-Papers",
-                "stars": 219,
+                "stars": 224,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -91,7 +91,7 @@
                 "open_issues": 59,
                 "owner": "bytedance",
                 "repo": "UI-TARS",
-                "stars": 11705,
+                "stars": 11716,
                 "topics": [
                   "research"
                 ]
@@ -132,10 +132,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-05-25T01:46:42Z",
-                "open_issues": 16,
+                "open_issues": 17,
                 "owner": "xlang-ai",
                 "repo": "OpenCUA",
-                "stars": 879,
+                "stars": 898,
                 "topics": [
                   "benchmark",
                   "computer-use-agent",
@@ -163,7 +163,7 @@
                 "open_issues": 2,
                 "owner": "hamishivi",
                 "repo": "tmax",
-                "stars": 371,
+                "stars": 381,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -184,7 +184,7 @@
                 "open_issues": 10,
                 "owner": "JIA-Lab-research",
                 "repo": "ARPO",
-                "stars": 164,
+                "stars": 163,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -258,6 +258,42 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
+            },
+            {
+              "node_type": "item",
+              "title": "A³: Learning CLI Agents with Structured Action Credit under Selective Observation [NeurIPS'26]",
+              "description": "[Code] [Model]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[NeurIPS 2026] Agentic RL for CLI agents with structured action credit assignment, budgeted workspace context selection, and ShellOps benchmarks.",
+                "homepage": "https://hoyant-su.github.io/agentic-rl-a3-project/",
+                "id": 1232482311,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-12-26T11:03:55Z",
+                "open_issues": 1,
+                "owner": "Hoyant-Su",
+                "repo": "Agentic-RL-A3",
+                "stars": 20,
+                "topics": [
+                  "agentic-ai",
+                  "agentic-rl",
+                  "cli-agent",
+                  "cli-agents",
+                  "credit-assignment",
+                  "harness",
+                  "harness-design",
+                  "llm",
+                  "llm-agents",
+                  "neurips-2026",
+                  "reinforcement-learning",
+                  "rl-for-agents",
+                  "shell-agent",
+                  "verl"
+                ]
+              },
+              "first_seen": "2027-01-02T14:24:01.159Z"
             }
           ],
           "description": null,
@@ -279,10 +315,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-02-27T13:12:11Z",
-                "open_issues": 103,
+                "open_issues": 109,
                 "owner": "Alibaba-NLP",
                 "repo": "DeepResearch",
-                "stars": 20201,
+                "stars": 20245,
                 "topics": [
                   "agent",
                   "alibaba",
@@ -310,10 +346,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-02-27T13:12:11Z",
-                "open_issues": 103,
+                "open_issues": 109,
                 "owner": "Alibaba-NLP",
                 "repo": "DeepResearch",
-                "stars": 20201,
+                "stars": 20245,
                 "topics": [
                   "agent",
                   "alibaba",
@@ -341,10 +377,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-02-27T13:12:11Z",
-                "open_issues": 103,
+                "open_issues": 109,
                 "owner": "Alibaba-NLP",
                 "repo": "DeepResearch",
-                "stars": 20201,
+                "stars": 20245,
                 "topics": [
                   "agent",
                   "alibaba",
@@ -375,7 +411,7 @@
                 "open_issues": 40,
                 "owner": "PeterGriffinJin",
                 "repo": "Search-R1",
-                "stars": 5610,
+                "stars": 5640,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -393,7 +429,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-05-16T10:31:58Z",
-                "open_issues": 31,
+                "open_issues": 30,
                 "owner": "Agent-RL",
                 "repo": "ReCall",
                 "stars": 1449,
@@ -420,10 +456,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-08-16T17:34:58Z",
-                "open_issues": 0,
+                "open_issues": 4,
                 "owner": "Alibaba-NLP",
                 "repo": "ZeroSearch",
-                "stars": 1311,
+                "stars": 1310,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -441,10 +477,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-10-11T17:40:42Z",
-                "open_issues": 3,
+                "open_issues": 5,
                 "owner": "RUC-NLPIR",
                 "repo": "ARPO",
-                "stars": 1147,
+                "stars": 1155,
                 "topics": [
                   "agentic-rl",
                   "reinforcement-learning",
@@ -471,7 +507,7 @@
                 "open_issues": 9,
                 "owner": "GAIR-NLP",
                 "repo": "DeepResearcher",
-                "stars": 808,
+                "stars": 806,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -492,7 +528,7 @@
                 "open_issues": 21,
                 "owner": "RUCAIBox",
                 "repo": "R1-Searcher",
-                "stars": 728,
+                "stars": 729,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -509,7 +545,7 @@
                 "id": 1032362388,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2025-11-26T06:28:16Z",
+                "last_commit": "2027-01-01T04:14:56Z",
                 "open_issues": 14,
                 "owner": "inclusionAI",
                 "repo": "ASearcher",
@@ -531,10 +567,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-21T09:01:41Z",
-                "open_issues": 3,
+                "open_issues": 5,
                 "owner": "Tencent",
                 "repo": "CognitiveKernel-Pro",
-                "stars": 532,
+                "stars": 531,
                 "topics": [
                   "agent",
                   "llm"
@@ -558,7 +594,7 @@
                 "open_issues": 0,
                 "owner": "TsinghuaC3I",
                 "repo": "SSRL",
-                "stars": 210,
+                "stars": 211,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -573,16 +609,40 @@
                 "description": "REDSearch: A scalable, cost-efficient framework for long-horizon search agents. Features complex task synthesis, optimized mid-training, post-training (SFT and Agentic RL)",
                 "homepage": null,
                 "id": 1158548420,
-                "language": null,
+                "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-02-26T14:10:04Z",
+                "last_commit": "2026-12-04T07:19:41Z",
                 "open_issues": 7,
                 "owner": "RedSearchAgent",
                 "repo": "REDSearcher",
-                "stars": 145,
+                "stars": 147,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
+            },
+            {
+              "node_type": "item",
+              "title": "SPADER: Step-wise Peer Advantage with Diversity-Aware Exploration Rewards for Multi-Answer Question Answering [EMNLP'26]",
+              "description": "KhanCold/spader",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Reinforcement learning framework for tool-augmented multi-answer question answering with step-wise peer advantage and diversity-aware exploration rewards.",
+                "homepage": null,
+                "id": 1254109005,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-08T13:17:00Z",
+                "open_issues": 0,
+                "owner": "KhanCold",
+                "repo": "spader",
+                "stars": 134,
+                "topics": [
+                  "agent",
+                  "reinforcement-learning"
+                ]
+              },
+              "first_seen": "2027-01-02T14:24:01.159Z"
             },
             {
               "node_type": "item",
@@ -646,10 +706,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-07-15T18:11:03Z",
-                "open_issues": 13,
+                "open_issues": 15,
                 "owner": "TIGER-AI-Lab",
                 "repo": "verl-tool",
-                "stars": 1059,
+                "stars": 1062,
                 "topics": [
                   "agent",
                   "learning",
@@ -675,7 +735,7 @@
                 "open_issues": 2,
                 "owner": "qiancheng0",
                 "repo": "ToolRL",
-                "stars": 535,
+                "stars": 539,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -696,7 +756,7 @@
                 "open_issues": 24,
                 "owner": "GAIR-NLP",
                 "repo": "ToRL",
-                "stars": 349,
+                "stars": 352,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -738,7 +798,7 @@
                 "open_issues": 4,
                 "owner": "OoDBag",
                 "repo": "VisTA",
-                "stars": 29,
+                "stars": 30,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -784,10 +844,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-10T07:54:20Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "aiming-lab",
                 "repo": "Agent0",
-                "stars": 1296,
+                "stars": 1299,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -805,10 +865,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-10T07:54:20Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "aiming-lab",
                 "repo": "Agent0",
-                "stars": 1296,
+                "stars": 1299,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -829,7 +889,7 @@
                 "open_issues": 1,
                 "owner": "Alibaba-Quark",
                 "repo": "SSP",
-                "stars": 107,
+                "stars": 109,
                 "topics": [
                   "agent",
                   "alibaba",
@@ -892,7 +952,7 @@
                 "open_issues": 93,
                 "owner": "Visual-Agent",
                 "repo": "DeepEyes",
-                "stars": 1300,
+                "stars": 1305,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -931,7 +991,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-04-07T12:24:53Z",
-                "open_issues": 3,
+                "open_issues": 5,
                 "owner": "EvolvingLMMs-Lab",
                 "repo": "multimodal-search-r1",
                 "stars": 493,
@@ -955,7 +1015,7 @@
                 "open_issues": 0,
                 "owner": "inclusionAI",
                 "repo": "Zooming-without-Zooming",
-                "stars": 201,
+                "stars": 202,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -980,10 +1040,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-09-25T14:18:57Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "aiming-lab",
                 "repo": "SkillRL",
-                "stars": 1059,
+                "stars": 1088,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1008,10 +1068,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2025-05-11T09:09:41Z",
-                "open_issues": 25,
+                "open_issues": 26,
                 "owner": "BytedTsinghua-SIA",
                 "repo": "DAPO",
-                "stars": 1966,
+                "stars": 1965,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1029,7 +1089,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-06-06T03:14:28Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "SkyworkAI",
                 "repo": "Skywork-OR1",
                 "stars": 738,
@@ -1102,7 +1162,7 @@
                 "open_issues": 2,
                 "owner": "studio-dots-ai",
                 "repo": "dots3-note-prev",
-                "stars": 151,
+                "stars": 153,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1123,8 +1183,17 @@
                 "open_issues": 0,
                 "owner": "aim-uofa",
                 "repo": "Self-Distillation-AgentRL",
-                "stars": 97,
-                "topics": []
+                "stars": 101,
+                "topics": [
+                  "agentic-rl",
+                  "benchmark",
+                  "grpo",
+                  "llm-agents",
+                  "opsd",
+                  "reinforcement-learning",
+                  "self-distillation",
+                  "verl"
+                ]
               },
               "first_seen": "2026-10-16T12:17:20.465Z"
             },
@@ -1158,24 +1227,35 @@
             },
             {
               "node_type": "item",
-              "title": "UFO: A Simple \"Try Again\" Can Elicit Multi-Turn LLM Reasoning [Preprint'25]",
-              "description": "lichengliu03/unary-feedback",
+              "title": "MOPD-Bench: Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation [Preprint'26]",
+              "description": "[Code] [Website]",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 987981025,
+                "description": "Multi-Teacher On-Policy Distillation (MOPD) Training and Evaluation Framework",
+                "homepage": "https://aim-uofa.github.io/MOPD-Bench/",
+                "id": 1508068913,
                 "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-03-31T06:47:46Z",
-                "open_issues": 2,
-                "owner": "lichengliu03",
-                "repo": "unary-feedback",
-                "stars": 43,
-                "topics": []
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-23T03:39:10Z",
+                "open_issues": 3,
+                "owner": "aim-uofa",
+                "repo": "MOPD-Bench",
+                "stars": 63,
+                "topics": [
+                  "agentic-rl",
+                  "benchmark",
+                  "knowledge-distillation",
+                  "large-language-models",
+                  "mopd",
+                  "multi-teacher-distillation",
+                  "on-policy-distillation",
+                  "opd",
+                  "post-training",
+                  "reinforcement-learning"
+                ]
               },
-              "first_seen": "2026-08-28T19:23:29.938Z"
+              "first_seen": "2027-01-02T14:24:01.159Z"
             },
             {
               "node_type": "item",
@@ -1189,11 +1269,11 @@
                 "id": 1293778632,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T20:42:42Z",
+                "last_commit": "2026-12-18T23:46:50Z",
                 "open_issues": 0,
                 "owner": "haoranlustat",
                 "repo": "NeuroMAS",
-                "stars": 5,
+                "stars": 6,
                 "topics": [
                   "agentic-ai",
                   "large-language-models",
@@ -1234,11 +1314,11 @@
                 "id": 1141514919,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T21:06:12Z",
-                "open_issues": 358,
+                "last_commit": "2026-12-31T16:26:49Z",
+                "open_issues": 350,
                 "owner": "harbor-framework",
                 "repo": "terminal-bench",
-                "stars": 1183,
+                "stars": 1381,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1255,11 +1335,11 @@
                 "id": 1141514363,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T19:41:25Z",
-                "open_issues": 513,
+                "last_commit": "2027-01-02T12:58:35Z",
+                "open_issues": 429,
                 "owner": "harbor-framework",
                 "repo": "terminal-bench-science",
-                "stars": 1007,
+                "stars": 1092,
                 "topics": [
                   "agentic-ai",
                   "ai-for-science",
@@ -1280,11 +1360,11 @@
                 "id": 1436534478,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T13:56:19Z",
-                "open_issues": 1,
+                "last_commit": "2027-01-01T02:56:06Z",
+                "open_issues": 6,
                 "owner": "Gen-Verse",
                 "repo": "Science-Last-Exam",
-                "stars": 33,
+                "stars": 53,
                 "topics": [
                   "agentic-workflow",
                   "ai4science",
@@ -1300,6 +1380,42 @@
                 ]
               },
               "first_seen": "2026-11-13T15:17:55.994Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ShellOps: A Verifiable CLI Benchmark Suite for Repository-Scale Filesystem Tasks [NeurIPS'26]",
+              "description": "[Dataset] [Code]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[NeurIPS 2026] Agentic RL for CLI agents with structured action credit assignment, budgeted workspace context selection, and ShellOps benchmarks.",
+                "homepage": "https://hoyant-su.github.io/agentic-rl-a3-project/",
+                "id": 1232482311,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-12-26T11:03:55Z",
+                "open_issues": 1,
+                "owner": "Hoyant-Su",
+                "repo": "Agentic-RL-A3",
+                "stars": 20,
+                "topics": [
+                  "agentic-ai",
+                  "agentic-rl",
+                  "cli-agent",
+                  "cli-agents",
+                  "credit-assignment",
+                  "harness",
+                  "harness-design",
+                  "llm",
+                  "llm-agents",
+                  "neurips-2026",
+                  "reinforcement-learning",
+                  "rl-for-agents",
+                  "shell-agent",
+                  "verl"
+                ]
+              },
+              "first_seen": "2027-01-02T14:24:01.159Z"
             }
           ],
           "description": null,
@@ -1321,10 +1437,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-04-22T22:16:18Z",
-                "open_issues": 80,
+                "open_issues": 110,
                 "owner": "openai",
                 "repo": "simple-evals",
-                "stars": 4716,
+                "stars": 4738,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1357,16 +1473,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Marco Search Agent for Realistic and Challenging Agentic Search",
+                "description": "Marco-DeepResearch for Realistic and Challenging Agentic Search",
                 "homepage": null,
                 "id": 1079536737,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-22T11:09:45Z",
+                "last_commit": "2026-12-04T08:19:36Z",
                 "open_issues": 5,
                 "owner": "ATH-MaaS",
                 "repo": "Marco-DeepResearch",
-                "stars": 343,
+                "stars": 345,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1450,7 +1566,7 @@
                 "open_issues": 0,
                 "owner": "hkust-nlp",
                 "repo": "AgentVista",
-                "stars": 78,
+                "stars": 79,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1471,7 +1587,7 @@
                 "open_issues": 3,
                 "owner": "MMBrowseComp",
                 "repo": "MM-BrowseComp",
-                "stars": 71,
+                "stars": 72,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1516,11 +1632,11 @@
                 "id": 705433049,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T02:03:36Z",
-                "open_issues": 181,
+                "last_commit": "2027-01-02T08:14:45Z",
+                "open_issues": 115,
                 "owner": "xlang-ai",
                 "repo": "OSWorld",
-                "stars": 3284,
+                "stars": 3351,
                 "topics": [
                   "agent",
                   "artificial-intelligence",
@@ -1552,11 +1668,11 @@
                 "id": 1206519531,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-03T02:03:00Z",
-                "open_issues": 137,
+                "last_commit": "2026-12-13T03:00:56Z",
+                "open_issues": 181,
                 "owner": "TIGER-AI-Lab",
                 "repo": "ClawBench",
-                "stars": 1397,
+                "stars": 1482,
                 "topics": [
                   "agent-evaluation",
                   "agentic-ai",
@@ -1594,12 +1710,47 @@
                 "id": 1228589758,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-30T00:30:46Z",
-                "open_issues": 50,
+                "last_commit": "2027-01-01T01:31:24Z",
+                "open_issues": 62,
                 "owner": "rdi-berkeley",
                 "repo": "agents-last-exam",
-                "stars": 1209,
+                "stars": 1236,
                 "topics": []
+              },
+              "first_seen": "2026-08-28T19:23:29.938Z"
+            },
+            {
+              "node_type": "item",
+              "title": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks [Preprint'26]",
+              "description": "xlang-ai/OSWorld-V2",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks",
+                "homepage": "https://osworld-v2.xlang.ai",
+                "id": 1072748300,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2027-01-02T09:37:47Z",
+                "open_issues": 101,
+                "owner": "xlang-ai",
+                "repo": "OSWorld-V2",
+                "stars": 505,
+                "topics": [
+                  "agent",
+                  "artificial-intelligence",
+                  "benchmark",
+                  "computer-use-agent",
+                  "cua",
+                  "gui",
+                  "language-model",
+                  "large-action-model",
+                  "llm",
+                  "multimodal",
+                  "natural-language-processing",
+                  "reinforcement-learnin",
+                  "vlm"
+                ]
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
             },
@@ -1626,41 +1777,6 @@
             },
             {
               "node_type": "item",
-              "title": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks [Preprint'26]",
-              "description": "xlang-ai/OSWorld-V2",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks",
-                "homepage": "https://osworld-v2.xlang.ai",
-                "id": 1072748300,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-13T23:39:01Z",
-                "open_issues": 72,
-                "owner": "xlang-ai",
-                "repo": "OSWorld-V2",
-                "stars": 446,
-                "topics": [
-                  "agent",
-                  "artificial-intelligence",
-                  "benchmark",
-                  "computer-use-agent",
-                  "cua",
-                  "gui",
-                  "language-model",
-                  "large-action-model",
-                  "llm",
-                  "multimodal",
-                  "natural-language-processing",
-                  "reinforcement-learnin",
-                  "vlm"
-                ]
-              },
-              "first_seen": "2026-08-28T19:23:29.938Z"
-            },
-            {
-              "node_type": "item",
               "title": "ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use [Paper]",
               "description": "likaixin2000/ScreenSpot-Pro-GUI-Grounding",
               "children": [],
@@ -1671,11 +1787,11 @@
                 "id": 905640838,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-06-17T14:27:31Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-27T08:05:15Z",
+                "open_issues": 7,
                 "owner": "likaixin2000",
                 "repo": "ScreenSpot-Pro-GUI-Grounding",
-                "stars": 398,
+                "stars": 396,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1730,7 +1846,7 @@
                 "open_issues": 28,
                 "owner": "OpenManus",
                 "repo": "OpenManus-RL",
-                "stars": 4185,
+                "stars": 4188,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1747,11 +1863,11 @@
                 "id": 922278962,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-10-28T23:23:36Z",
-                "open_issues": 31,
+                "last_commit": "2026-12-27T10:13:38Z",
+                "open_issues": 35,
                 "owner": "mll-lab-nu",
                 "repo": "RAGEN",
-                "stars": 2855,
+                "stars": 2867,
                 "topics": [
                   "agent-rl",
                   "agentic-ai",
@@ -1775,11 +1891,11 @@
                 "id": 970890722,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T20:18:29Z",
-                "open_issues": 689,
+                "last_commit": "2027-01-02T14:02:41Z",
+                "open_issues": 726,
                 "owner": "skyrl-project",
                 "repo": "SkyRL",
-                "stars": 2589,
+                "stars": 2650,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1796,11 +1912,11 @@
                 "id": 942373331,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-23T18:23:03Z",
+                "last_commit": "2026-12-21T18:32:23Z",
                 "open_issues": 52,
                 "owner": "AgentR1",
                 "repo": "Agent-R1",
-                "stars": 1727,
+                "stars": 1738,
                 "topics": [
                   "agent",
                   "agentic-rl",
@@ -1822,10 +1938,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-19T11:13:07Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "XiaomiMiMo",
                 "repo": "verl",
-                "stars": 767,
+                "stars": 782,
                 "topics": []
               },
               "first_seen": "2026-09-29T13:58:59.508Z"
@@ -1842,11 +1958,11 @@
                 "id": 942934124,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-03T06:50:57Z",
-                "open_issues": 9,
+                "last_commit": "2026-12-31T19:42:53Z",
+                "open_issues": 3,
                 "owner": "mll-lab-nu",
                 "repo": "VAGEN",
-                "stars": 529,
+                "stars": 532,
                 "topics": [
                   "agent",
                   "embodied-ai",
@@ -1880,7 +1996,7 @@
                 "open_issues": 1,
                 "owner": "Danau5tin",
                 "repo": "terminal-bench-rl",
-                "stars": 418,
+                "stars": 419,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1897,11 +2013,11 @@
                 "id": 1171472579,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-08-22T09:43:35Z",
+                "last_commit": "2026-12-04T03:13:58Z",
                 "open_issues": 1,
                 "owner": "AgentR1",
                 "repo": "Claw-R1",
-                "stars": 192,
+                "stars": 193,
                 "topics": [
                   "agent",
                   "agentic-rl",
@@ -1909,6 +2025,48 @@
                 ]
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
+            },
+            {
+              "node_type": "item",
+              "title": "MotorAssistEnv: Biophysically Calibrated Closed-Loop Deep Brain Stimulation RL Environment for LLM & Policy Agents (OpenEnv + Gymnasium + GRPO) [Docs]",
+              "description": "VirusHacks/parkinson-disease",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "An open research benchmark for adaptive deep brain stimulation (DBS) in Parkinson's disease. A reinforcement-learning environment calibrated on the Fleming et al. (2023) motor-network model, with 10 clinical tasks, deterministic graders, a Gymnasium interface and a reproducible leaderboard.",
+                "homepage": "https://virushacks.github.io/parkinson-disease/",
+                "id": 1218130870,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-31T08:37:41Z",
+                "open_issues": 140,
+                "owner": "VirusHacks",
+                "repo": "parkinson-disease",
+                "stars": 4,
+                "topics": [
+                  "benchmark",
+                  "closed-loop-control",
+                  "computational-neuroscience",
+                  "deep-brain-simulation",
+                  "good-first-issues",
+                  "grpo",
+                  "gymnasium",
+                  "huggingface",
+                  "llm-agents",
+                  "medical-ai",
+                  "meta-pytorch",
+                  "neurostimulation",
+                  "openenv",
+                  "parkinson-disease",
+                  "python",
+                  "pytorch",
+                  "reinforcement-learning",
+                  "rlvr",
+                  "trl",
+                  "unsloth"
+                ]
+              },
+              "first_seen": "2027-01-02T14:24:01.159Z"
             }
           ],
           "description": null,
@@ -1930,10 +2088,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-06-02T16:36:00Z",
-                "open_issues": 23,
+                "open_issues": 24,
                 "owner": "Open-Reasoner-Zero",
                 "repo": "Open-Reasoner-Zero",
-                "stars": 2104,
+                "stars": 2103,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1954,7 +2112,7 @@
                 "open_issues": 38,
                 "owner": "lsdefine",
                 "repo": "simple_GRPO",
-                "stars": 1722,
+                "stars": 1725,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:29.938Z"
@@ -1978,11 +2136,11 @@
                 "id": 954873280,
                 "language": "Shell",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T17:38:47Z",
-                "open_issues": 352,
+                "last_commit": "2027-01-01T00:08:25Z",
+                "open_issues": 451,
                 "owner": "a2aproject",
                 "repo": "A2A",
-                "stars": 26806,
+                "stars": 27156,
                 "topics": [
                   "a2a",
                   "a2a-mcp",
@@ -2008,10 +2166,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-01-25T16:35:16Z",
-                "open_issues": 202,
+                "open_issues": 255,
                 "owner": "lastmile-ai",
                 "repo": "mcp-agent",
-                "stars": 8595,
+                "stars": 8613,
                 "topics": [
                   "agents",
                   "ai",
@@ -2048,11 +2206,11 @@
             "id": 881221486,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-03T06:31:58Z",
-            "open_issues": 1602,
+            "last_commit": "2027-01-02T11:06:46Z",
+            "open_issues": 2013,
             "owner": "verl-project",
             "repo": "verl",
-            "stars": 24441,
+            "stars": 24741,
             "topics": []
           },
           "first_seen": "2026-08-28T19:23:29.938Z"
@@ -2069,11 +2227,11 @@
             "id": 1004140701,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T08:05:38Z",
-            "open_issues": 620,
+            "last_commit": "2026-12-29T07:31:29Z",
+            "open_issues": 800,
             "owner": "THUDM",
             "repo": "slime",
-            "stars": 8908,
+            "stars": 9001,
             "topics": []
           },
           "first_seen": "2026-08-28T19:23:29.938Z"
@@ -2090,11 +2248,11 @@
             "id": 1032170083,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-03T06:47:38Z",
-            "open_issues": 1009,
+            "last_commit": "2027-01-02T14:23:53Z",
+            "open_issues": 1329,
             "owner": "harbor-framework",
             "repo": "harbor",
-            "stars": 7688,
+            "stars": 8588,
             "topics": [
               "evals",
               "rl-environments",
@@ -2115,11 +2273,11 @@
             "id": 922406522,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T23:56:40Z",
-            "open_issues": 216,
+            "last_commit": "2026-12-18T03:05:31Z",
+            "open_issues": 282,
             "owner": "rllm-org",
             "repo": "rllm",
-            "stars": 5936,
+            "stars": 5974,
             "topics": [
               "agent-framework",
               "agentic-workflow",
@@ -2141,46 +2299,21 @@
         },
         {
           "node_type": "item",
-          "title": "ROLL: Reinforcement Learning Optimization for Large-Scale Learning [Code]",
-          "description": "alibaba/ROLL",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "An Efficient and User-Friendly Scaling Library for Reinforcement Learning with Large Language Models",
-            "homepage": "https://alibaba.github.io/ROLL/",
-            "id": 991939049,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-12-03T05:47:47Z",
-            "open_issues": 158,
-            "owner": "alibaba",
-            "repo": "ROLL",
-            "stars": 3463,
-            "topics": [
-              "agentic",
-              "rlhf",
-              "rlvr"
-            ]
-          },
-          "first_seen": "2026-08-28T19:23:29.938Z"
-        },
-        {
-          "node_type": "item",
           "title": "HUD: A toolkit for building RL environments with verifiable, task-based rewards for LLM agents (coding, browser, computer-use, robotics), runnable as evals and RL training [Code]",
           "description": "hud-evals/hud-python",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "RL environments + evals for AI agents. Define once, train anything.",
+            "description": "The framework for evals and RL environments.",
             "homepage": "https://www.hud.ai",
             "id": 941344611,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T22:46:32Z",
-            "open_issues": 12,
+            "last_commit": "2027-01-02T13:04:19Z",
+            "open_issues": 17,
             "owner": "hud-evals",
             "repo": "hud-python",
-            "stars": 336,
+            "stars": 348,
             "topics": [
               "agents",
               "evals",
@@ -2197,6 +2330,31 @@
         },
         {
           "node_type": "item",
+          "title": "ROLL: Reinforcement Learning Optimization for Large-Scale Learning [Code]",
+          "description": "alibaba/ROLL",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An Efficient and User-Friendly Scaling Library for Reinforcement Learning with Large Language Models",
+            "homepage": "http://alibaba.github.io/ROLL",
+            "id": 1492630306,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2027-01-02T01:10:31Z",
+            "open_issues": 45,
+            "owner": "alibaba",
+            "repo": "ROLL",
+            "stars": 22,
+            "topics": [
+              "agentic",
+              "rlhf",
+              "rlvr"
+            ]
+          },
+          "first_seen": "2027-01-02T14:24:01.159Z"
+        },
+        {
+          "node_type": "item",
           "title": "AgentCreditBench: Exact-oracle, CPU-only conformance tests for turn-level credit assignment and advantage estimators in agentic RL [Website]",
           "description": "hectopascal/agent-credit-bench",
           "children": [],
@@ -2207,7 +2365,7 @@
             "id": 1347743277,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-02T11:38:07Z",
+            "last_commit": "2027-01-01T11:36:57Z",
             "open_issues": 0,
             "owner": "hectopascal",
             "repo": "agent-credit-bench",
@@ -2247,10 +2405,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-03-04T03:39:29Z",
-            "open_issues": 19,
+            "open_issues": 25,
             "owner": "Shichun-Liu",
             "repo": "Agent-Memory-Paper-List",
-            "stars": 2494,
+            "stars": 2563,
             "topics": [
               "agent",
               "memory"
@@ -2271,10 +2429,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-06-18T07:12:43Z",
-            "open_issues": 13,
+            "open_issues": 18,
             "owner": "HHHHHejia",
             "repo": "Awesome-AgenticLLM-RL-Papers",
-            "stars": 1932,
+            "stars": 1937,
             "topics": []
           },
           "first_seen": "2026-08-28T19:23:29.938Z"
@@ -2292,10 +2450,10 @@
             "language": null,
             "license": null,
             "last_commit": "2025-09-18T18:48:52Z",
-            "open_issues": 10,
+            "open_issues": 11,
             "owner": "WuizaKaseiyo",
             "repo": "awesome-deep-research-agent",
-            "stars": 639,
+            "stars": 640,
             "topics": []
           },
           "first_seen": "2026-08-28T19:23:29.938Z"
@@ -2334,10 +2492,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-07-30T04:43:09Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "ventr1c",
             "repo": "Awesome-RL-based-Agentic-Search-Papers",
-            "stars": 302,
+            "stars": 301,
             "topics": []
           },
           "first_seen": "2026-08-28T19:23:29.938Z"
@@ -2355,10 +2513,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-10-14T08:01:36Z",
-            "open_issues": 6,
+            "open_issues": 9,
             "owner": "YunjiaXi",
             "repo": "Awesome-Search-Agent-Papers",
-            "stars": 219,
+            "stars": 224,
             "topics": []
           },
           "first_seen": "2026-08-28T19:23:29.938Z"
@@ -2389,7 +2547,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T08:54:37.362Z",
+    "last_updated": "2027-01-02T14:24:01.159Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of reinforcement learning (RL) for agents.",
@@ -2397,7 +2555,7 @@
       "id": 961899332,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-23T09:41:37Z",
+      "last_commit": "2026-12-28T11:09:08Z",
       "open_issues": 0,
       "owner": "Necolizer",
       "repo": "awesome-rl-for-agents",
@@ -2410,7 +2568,7 @@
         "reinforcement-learning"
       ]
     },
-    "original_repository_sha": "5973b16fe3a523cd943b9ffe63e073d60dbef6e5",
+    "original_repository_sha": "2f8a8c42e160f9b9cd06af64c616ca40f0d8f656",
     "enhanced_repository": "enhansome/enhansome-rl-for-agents",
     "enhanced_repository_description": null,
     "title": "Awesome RL for Agents with stars"
